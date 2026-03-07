@@ -1,0 +1,71 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background-color: #3499dd;
+  font-family: "Roboto", sans-serif;
+}
+.container {
+  background-color: white;
+  padding: 30px;
+  margin: 50px auto;
+  width: 100%;
+  max-width: 450px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 5px;
+}
+hr {
+  border: none;
+  height: 1px;
+  background-color: #ddd;
+  margin: 20px 0;
+  width: 100%;
+}
+.heading h1 {
+  font-size: 40px;
+  font-weight: 500;
+}
+.heading p {
+  color: gray;
+  margin-top: 5px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.name {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+.name input {
+  width: calc(50% - 5px);
+}
+input:not([type="checkbox"]):not([type="submit"]) {
+  background-color: #f1f1f1;
+  border: none;
+  padding: 15px;
+  border-radius: 10px;
+  width: 100%;
+}
+.checkbox {
+  font-size: 15px;
+  color: gray;
+}
+.checkbox span {
+  color: #3499dd;
+}
+
+input[type="submit"] {
+  width: fit-content;
+  color: white;
+  background-color: #3499dd;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 10px 25px;
+  border-radius: 3px;
+}
